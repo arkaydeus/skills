@@ -1,28 +1,23 @@
 # skills
 
-Agent skills for Cursor and Grok Bot.
+The skills that lived here have moved to [arkaydeus/ork-skills](https://github.com/arkaydeus/ork-skills). This repository no longer holds any skills.
 
-## motion
+## Moved
 
-Code-first animation: the model writes a deterministic program, Playwright captures `seek(t)` frames, ffmpeg encodes. Start with `motion`, which asks what you are doing and reads only the reference that stage needs (product reel, UI demo, three.js loop, mascot, sound, X export, critique loop, session budget, client quote).
-
-Credits: [Florence (@flxrnc)](https://x.com/flxrnc), [damkin (@damkina7)](https://x.com/damkina7).
-
-### Install
+`motion`, `bun-testing`, `unslop` and `website-audit` now live in [arkaydeus/ork-skills](https://github.com/arkaydeus/ork-skills):
 
 ```bash
-npx skills add arkaydeus/skills --skill motion
+npx skills add arkaydeus/ork-skills --skill motion
+npx skills add arkaydeus/ork-skills --skill bun-testing
+npx skills add arkaydeus/ork-skills --skill unslop
+npx skills add arkaydeus/ork-skills --skill website-audit
 ```
 
-Or copy `motion/SKILL.md` into your skills folder.
+`npx skills add arkaydeus/skills --skill motion` no longer works. A copy already installed from this repository keeps working; add it again from ork-skills to pick up later changes.
 
-### Use
+## motion: old names
 
-Invoke `/motion` or `@motion` when your client supports skill commands. Use it first on any animation job; it loads only the reference it needs.
-
-### Renamed
-
-The eleven `motion-*` skills are now one skill, `motion`. Existing installs should remove the old names:
+Before the move, the eleven `motion-*` skills became one skill, `motion`. Installs that still have the old names should remove them:
 
 ```bash
 npx skills remove motion-studio
@@ -38,28 +33,18 @@ npx skills remove motion-harness
 npx skills remove motion-pricing
 ```
 
-Then add `motion` with the install command above.
+Then add `motion` from ork-skills with the command above.
 
-| Old skill | Now |
+| Old skill | Now, inside `motion` |
 | --- | --- |
-| `motion-studio` | `motion` (entry) |
-| `motion-render` | `motion/references/render.md` |
-| `motion-prompt` | `motion/references/brief.md` |
-| `motion-maths` | `motion/references/maths.md` |
-| `motion-principles` | `motion/references/principles.md` |
-| `motion-engines` | `motion/references/engines.md` |
-| `motion-sound` | `motion/references/sound.md` |
-| `motion-critique` | `motion/references/critique.md` |
-| `motion-export` | `motion/references/export.md` |
-| `motion-harness` | `motion/references/harness.md` |
-| `motion-pricing` | `motion/references/pricing.md` |
-
-## Moved
-
-`bun-testing`, `unslop` and `website-audit` now live in [arkaydeus/ork-skills](https://github.com/arkaydeus/ork-skills):
-
-```bash
-npx skills add arkaydeus/ork-skills --skill bun-testing
-npx skills add arkaydeus/ork-skills --skill unslop
-npx skills add arkaydeus/ork-skills --skill website-audit
-```
+| `motion-studio` | `SKILL.md` (entry) |
+| `motion-render` | `references/render.md` |
+| `motion-prompt` | `references/brief.md` |
+| `motion-maths` | `references/maths.md` |
+| `motion-principles` | `references/principles.md` |
+| `motion-engines` | `references/engines.md` |
+| `motion-sound` | `references/sound.md` |
+| `motion-critique` | `references/critique.md` |
+| `motion-export` | `references/export.md` |
+| `motion-harness` | `references/harness.md` |
+| `motion-pricing` | `references/pricing.md` |
